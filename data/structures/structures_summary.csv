@@ -1,0 +1,4 @@
+pdb_id,mutations,ligand,resolution
+1J3I,wild-type,WR99210,2.33
+1J3J,C59R;S108N,pyrimethamine,2.30
+1J3K,N51I;C59R;S108N;I164L,WR99210,2.10

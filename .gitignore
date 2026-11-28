@@ -1,0 +1,21 @@
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Runtime and generated logs
+*.pid
+*.out
+*.log
+
+# Backups
+*_backup.csv
+
+# Environment files
+.env
+.env.*
+
+# Git cannot express file-size rules natively. Files over 50 MB are
+# excluded from the initial index by the setup command.

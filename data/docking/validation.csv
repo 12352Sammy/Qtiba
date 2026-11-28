@@ -1,0 +1,4 @@
+structure,inhibitor,best_docking_score_kcal_mol,rmsd_A,box_center_x,box_center_y,box_center_z
+1J3I,WR99210,-9.445,5.170,28.318,5.939,59.712
+1J3J,pyrimethamine,-9.353,4.189,28.099,5.402,58.553
+1J3K,WR99210,-9.136,5.016,29.099,5.924,60.062

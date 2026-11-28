@@ -1,0 +1,249 @@
+chembl_id,name,activity_type,activity_value,units,stage,reason
+CHEMBL324775,CHEMBL324775,Ki,3.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL416373,CHEMBL416373,Ki,0.4,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL291931,CHEMBL291931,Ki,7.2,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL119188,CHEMBL119188,Ki,0.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL747,cycloguanil,Ki,1.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL29773,CHEMBL29773,Ki,1.07,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL30937,CHEMBL30937,Ki,17.8,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22138,CHEMBL22138,Ki,1.7,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL56146,CHEMBL56146,Ki,6.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL119086,CHEMBL119086,Ki,1.8,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL325533,CHEMBL325533,Ki,38.2,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL326989,CHEMBL326989,Ki,15.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22139,CHEMBL22139,Ki,0.4,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL274031,CHEMBL274031,Ki,6.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL118581,CHEMBL118581,Ki,2.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL119224,CHEMBL119224,Ki,5.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22137,CHEMBL22137,Ki,3.7,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL19023,CHEMBL19023,Ki,23.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL119189,CHEMBL119189,Ki,1.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL118668,CHEMBL118668,Ki,5.9,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL278847,CHEMBL278847,Ki,0.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL333779,CHEMBL333779,Ki,1.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL118425,CHEMBL118425,Ki,7.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL416376,CHEMBL416376,Ki,1.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL118652,CHEMBL118652,Ki,1.8,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL118602,CHEMBL118602,Ki,3.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL118202,CHEMBL118202,Ki,2.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22,TRIMETHOPRIM,Ki,0.59,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL419055,CHEMBL419055,Ki,4.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL19633,DIAVERIDINE,Ki,11.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22327,CHEMBL22327,Ki,1.8,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL119568,CHEMBL119568,Ki,6.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL119669,CHEMBL119669,Ki,2.2,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22146,CHEMBL22146,Ki,2.2,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22811,CHEMBL22811,Ki,0.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22901,CHEMBL22901,Ki,0.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL120123,CHEMBL120123,Ki,3.4,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL118870,CHEMBL118870,Ki,8.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL419231,CHEMBL419231,Ki,1.8,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL332013,CHEMBL332013,Ki,15.4,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL279948,CHEMBL279948,Ki,8.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL115483,CHEMBL115483,Ki,2.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL36,pyrimethamine,Ki,0.19,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL21395,CHEMBL21395,Ki,0.8,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL7004,CHEMBL7004,Ki,1.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL433204,CHEMBL433204,Ki,3838.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL92182,CHEMBL92182,Ki,23.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL89959,CHEMBL89959,Ki,5.9,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL90292,CHEMBL90292,Ki,3.7,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL93153,CHEMBL93153,Ki,1.4,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL94281,CHEMBL94281,Ki,30.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL93001,CHEMBL93001,Ki,88.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL90703,CHEMBL90703,Ki,4.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL90358,CHEMBL90358,Ki,167.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL93484,CHEMBL93484,Ki,4.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL93974,CHEMBL93974,Ki,1.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL92583,CHLORCYCLOGUANIL,Ki,1.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL93893,CHEMBL93893,Ki,2.9,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL6742,CHEMBL6742,Ki,20.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL13636,CHEMBL13636,Ki,4.2,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL7005,CHEMBL7005,Ki,4.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL6741,CHEMBL6741,Ki,1.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL93889,CHEMBL93889,Ki,4.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL443013,CHEMBL443013,Ki,13.7,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL92846,CHEMBL92846,Ki,85.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL90018,CHEMBL90018,Ki,0.84,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL93888,CHEMBL93888,Ki,2.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL329687,CHEMBL329687,Ki,10.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL90461,CHEMBL90461,Ki,5.7,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL92047,CHEMBL92047,Ki,3.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL91345,CHEMBL91345,Ki,7.7,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL264392,CHEMBL264392,Ki,60.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL93748,CHEMBL93748,Ki,5.7,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL7130,CHEMBL7130,Ki,2.2,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL365894,CHEMBL365894,Ki,930.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL95274,CHEMBL95274,Ki,1500.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL97598,CHEMBL97598,Ki,600.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL94470,CHEMBL94470,Ki,2300.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL243185,PHENYLTHIOSEMICARBAZONE,Ki,9000.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL95609,CHEMBL95609,Ki,800.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL186838,CHEMBL186838,Ki,1700.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL95783,CHEMBL95783,Ki,2000.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL95615,CHEMBL95615,Ki,410.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL323554,CHEMBL323554,Ki,900.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL95567,CHEMBL95567,Ki,800.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL95725,CHEMBL95725,Ki,4200.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL280410,CHEMBL280410,Ki,12.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL21799,ETOPRINE,Ki,0.79,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL279492,CHEMBL279492,Ki,0.74,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL279986,CHEMBL279986,Ki,90.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22405,CHEMBL22405,Ki,0.14,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22271,CHEMBL22271,Ki,7.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL21494,CHEMBL21494,Ki,0.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL282275,CHEMBL282275,Ki,0.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22693,CHEMBL22693,Ki,0.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL21357,CHEMBL21357,Ki,0.84,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL21691,CHEMBL21691,Ki,0.7,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL278813,CHEMBL278813,Ki,1.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL21778,CHEMBL21778,Ki,0.4,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL21885,CHEMBL21885,Ki,0.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22403,CHEMBL22403,Ki,0.4,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL25112,CHEMBL25112,Ki,0.9,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL281412,CHEMBL281412,Ki,0.9,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22148,CHEMBL22148,Ki,2.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL434771,CHEMBL434771,Ki,1.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22357,CHEMBL22357,Ki,0.92,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL21408,CHEMBL21408,Ki,10.9,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL416552,CHEMBL416552,Ki,0.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL21690,CHEMBL21690,Ki,41.9,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL21414,CHEMBL21414,Ki,6.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL21921,CHEMBL21921,Ki,1.2,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22039,CHEMBL22039,Ki,1.9,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL21407,CHEMBL21407,Ki,0.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL22129,CHEMBL22129,Ki,1.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL279509,CHEMBL279509,Ki,4.2,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL161117,CHEMBL161117,Ki,1.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL346932,CHEMBL346932,Ki,0.8,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL158639,CHEMBL158639,Ki,4.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL346982,CHEMBL346982,Ki,0.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL352195,CHEMBL352195,Ki,1.4,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL161757,CHEMBL161757,Ki,0.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL159052,CHEMBL159052,Ki,2.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL444605,CHEMBL444605,Ki,1.8,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL354011,CHEMBL354011,Ki,2.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL161009,CHEMBL161009,Ki,2.4,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL347190,CHEMBL347190,Ki,5.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL158054,CHEMBL158054,Ki,3.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL159032,CHEMBL159032,Ki,0.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL158691,CHEMBL158691,Ki,25.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL345146,CHEMBL345146,Ki,36.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL161451,CHEMBL161451,Ki,0.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL351099,CHEMBL351099,Ki,0.7,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL159040,CHEMBL159040,Ki,58.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL422005,CHEMBL422005,Ki,2.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL352441,CHEMBL352441,Ki,0.8,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL158570,CHEMBL158570,Ki,1.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL346963,CHEMBL346963,Ki,0.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL348151,CHEMBL348151,Ki,0.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL162126,CHEMBL162126,Ki,0.7,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL161673,CHEMBL161673,Ki,0.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL161034,CHEMBL161034,Ki,0.4,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL129788,WR99210,Ki,1.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL185800,CHEMBL185800,Ki,180.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL365481,CHEMBL365481,Ki,2300.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL549325,CHEMBL549325,IC50,35500.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL1939368,CHEMBL1939368,IC50,6.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL545921,CHEMBL545921,IC50,0.57,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL544227,CHLORCYCLOGUANIL HYDROCHLORIDE,IC50,1.5,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL3819601,CHEMBL3819601,IC50,229.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL2387269,CHEMBL2387269,IC50,4.6,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL138060,CHEMBL138060,IC50,0.39,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL34259,METHOTREXATE,IC50,0.891,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4210735,CHEMBL4210735,IC50,80.9,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4207961,CHEMBL4207961,IC50,26.2,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4210479,CHEMBL4210479,IC50,61.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4209975,CHEMBL4209975,IC50,32.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4218177,CHEMBL4218177,IC50,39.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4214368,CHEMBL4214368,IC50,157.2,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4218788,CHEMBL4218788,IC50,118.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4207059,CHEMBL4207059,IC50,50.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4206536,CHEMBL4206536,IC50,180.2,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4213489,CHEMBL4213489,IC50,21.3,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4213904,CHEMBL4213904,IC50,55.6,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4216274,CHEMBL4216274,IC50,107.4,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4209486,CHEMBL4209486,IC50,84.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4213293,CHEMBL4213293,IC50,67.9,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4203015,CHEMBL4203015,IC50,70.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4211317,CHEMBL4211317,IC50,185.4,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4212687,CHEMBL4212687,IC50,225.5,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4211543,CHEMBL4211543,IC50,289.9,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL3040038,P218,Ki,0.43,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL5440218,CHEMBL5440218,Ki,1.06,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5404134,CHEMBL5404134,Ki,1.59,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5406769,CHEMBL5406769,Ki,0.29,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5417784,CHEMBL5417784,Ki,0.29,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5421199,CHEMBL5421199,Ki,0.25,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5432011,CHEMBL5432011,Ki,0.48,nM,preparation_or_docking,ValueError: RDKit molecule has 3 fragments. Must have 1.
+CHEMBL5415214,CHEMBL5415214,Ki,0.21,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5397904,CHEMBL5397904,Ki,0.23,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5598010,CHEMBL5598010,Ki,0.6,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597998,CHEMBL5597998,Ki,0.25,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5596188,CHEMBL5596188,Ki,0.24,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL5597854,CHEMBL5597854,Ki,0.26,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597280,CHEMBL5597280,Ki,0.58,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5598041,CHEMBL5598041,Ki,0.16,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5590041,CHEMBL5590041,Ki,0.67,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597152,CHEMBL5597152,Ki,0.24,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL1201746,PRALATREXATE,Ki,0.0134,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4553229,CHEMBL4553229,IC50,1.91,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL5786336,CHEMBL5786336,IC50,1.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL4468777,FANOTAPRIM,IC50,0.708,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL5822647,CHEMBL5822647,IC50,14.1,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL3913021,CHEMBL3913021,Ki,500000.0,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL5499545,CHEMBL5499545,Ki,0.29,nM,preparation_or_docking,TypeError: Error: True is not a string.
+CHEMBL545921,CHEMBL545921,IC50,0.57,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL544227,CHLORCYCLOGUANIL HYDROCHLORIDE,IC50,1.5,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL2387269,CHEMBL2387269,IC50,4.6,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5440218,CHEMBL5440218,Ki,1.06,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5404134,CHEMBL5404134,Ki,1.59,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5406769,CHEMBL5406769,Ki,0.29,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5417784,CHEMBL5417784,Ki,0.29,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5421199,CHEMBL5421199,Ki,0.25,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5432011,CHEMBL5432011,Ki,0.48,nM,preparation_or_docking,ValueError: RDKit molecule has 3 fragments. Must have 1.
+CHEMBL5415214,CHEMBL5415214,Ki,0.21,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5397904,CHEMBL5397904,Ki,0.23,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5598010,CHEMBL5598010,Ki,0.6,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597998,CHEMBL5597998,Ki,0.25,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597854,CHEMBL5597854,Ki,0.26,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597280,CHEMBL5597280,Ki,0.58,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5598041,CHEMBL5598041,Ki,0.16,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5590041,CHEMBL5590041,Ki,0.67,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597152,CHEMBL5597152,Ki,0.24,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL545921,CHEMBL545921,IC50,0.57,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL544227,CHLORCYCLOGUANIL HYDROCHLORIDE,IC50,1.5,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL2387269,CHEMBL2387269,IC50,4.6,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5440218,CHEMBL5440218,Ki,1.06,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5404134,CHEMBL5404134,Ki,1.59,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5406769,CHEMBL5406769,Ki,0.29,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5417784,CHEMBL5417784,Ki,0.29,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5421199,CHEMBL5421199,Ki,0.25,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5432011,CHEMBL5432011,Ki,0.48,nM,preparation_or_docking,ValueError: RDKit molecule has 3 fragments. Must have 1.
+CHEMBL5415214,CHEMBL5415214,Ki,0.21,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5397904,CHEMBL5397904,Ki,0.23,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5598010,CHEMBL5598010,Ki,0.6,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597998,CHEMBL5597998,Ki,0.25,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597854,CHEMBL5597854,Ki,0.26,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597280,CHEMBL5597280,Ki,0.58,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5598041,CHEMBL5598041,Ki,0.16,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5590041,CHEMBL5590041,Ki,0.67,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597152,CHEMBL5597152,Ki,0.24,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL545921,CHEMBL545921,IC50,0.57,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL544227,CHLORCYCLOGUANIL HYDROCHLORIDE,IC50,1.5,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL2387269,CHEMBL2387269,IC50,4.6,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5440218,CHEMBL5440218,Ki,1.06,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5404134,CHEMBL5404134,Ki,1.59,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5406769,CHEMBL5406769,Ki,0.29,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5417784,CHEMBL5417784,Ki,0.29,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5421199,CHEMBL5421199,Ki,0.25,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5432011,CHEMBL5432011,Ki,0.48,nM,preparation_or_docking,ValueError: RDKit molecule has 3 fragments. Must have 1.
+CHEMBL5415214,CHEMBL5415214,Ki,0.21,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5397904,CHEMBL5397904,Ki,0.23,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5598010,CHEMBL5598010,Ki,0.6,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597998,CHEMBL5597998,Ki,0.25,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597854,CHEMBL5597854,Ki,0.26,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597280,CHEMBL5597280,Ki,0.58,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5598041,CHEMBL5598041,Ki,0.16,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5590041,CHEMBL5590041,Ki,0.67,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
+CHEMBL5597152,CHEMBL5597152,Ki,0.24,nM,preparation_or_docking,ValueError: RDKit molecule has 2 fragments. Must have 1.
